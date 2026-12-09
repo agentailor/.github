@@ -16,7 +16,13 @@ Guides, open-source agents and tools for getting an AI agent that does real work
 
 ## Cameron
 
-**[Cameron](https://github.com/agentailor/cameron)** is a personal finance agent you own and run yourself, built in public alongside the blog with one tagged release per article. It tracks spending, imports bank exports and answers questions about where the money went, on your machine, against your database, with your API key.
+**[Cameron](https://github.com/agentailor/cameron)** is a finance-first agent you own and run yourself, built in public.
+
+- **Money:** imports bank exports, reads receipts and invoices, and answers questions about your spending.
+- **Connections:** MCP servers, with their credentials encrypted.
+- **Channels:** email it a receipt or a question, and it replies when it's done.
+- **Tasks:** a weekly digest, or tasks of your own, run on a schedule.
+- **Memory:** remembers your preferences across conversations.
 
 Three rules it never relaxes:
 
