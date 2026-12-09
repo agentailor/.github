@@ -41,7 +41,7 @@ A Next.js + LangGraph.js template with MCP integration, human-in-the-loop approv
 
 - [agentailor.com](https://agentailor.com): what an AI agent is, and how to find the right way to get one.
 - [blog.agentailor.com](https://blog.agentailor.com): practical guides to building, deploying and running agents, with working code.
-- [Agent Briefings](https://agentailor.substack.com/): essays on agent engineering.
+- [Agent Briefings](https://www.linkedin.com/newsletters/agent-briefings-7391777936955310080/): essays on agent engineering.
 - [The Agentailor agent](https://ai.agentailor.com): ask questions about building or running an agent, answered from the blog and these repos.
 
 Built by [Ali Ibrahim](https://x.com/ialijr) &nbsp;·&nbsp; [agentailor.com](https://agentailor.com)
